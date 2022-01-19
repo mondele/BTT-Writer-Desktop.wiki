@@ -1,2 +1,2 @@
 Observations:
-`{{locale.*n*}}` works on ts-home.html but not on ts-options-menu.html
+`{{locale.*n*}}` works on `ts-home.html` but not on `ts-options-menu.html`
